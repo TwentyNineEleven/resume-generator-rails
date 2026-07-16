@@ -1,0 +1,4 @@
+interface:
+  display_name: "Resume Generator Setup"
+  short_description: "Set up evidence-first resume generation"
+  default_prompt: "Use $resume-generator-setup to create my private evidence database and validate the package before tailoring a resume."

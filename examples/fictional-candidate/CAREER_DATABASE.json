@@ -1,0 +1,32 @@
+{
+  "candidate": {
+    "name": "Jordan Example",
+    "email": "jordan@example.invalid",
+    "phone": "555-0100",
+    "location": "Example City, ST",
+    "linkedin": "linkedin.com/in/jordan-example"
+  },
+  "roles": [
+    {
+      "id": "role_001",
+      "company": "Northstar Services",
+      "title": "Program Operations Manager",
+      "location": "Example City, ST",
+      "start": "2022-05",
+      "end": "present",
+      "context": "Fictional multi-site services organization used only for documentation examples."
+    },
+    {
+      "id": "role_002",
+      "company": "Harbor Analytics",
+      "title": "Business Analyst",
+      "location": "Example City, ST",
+      "start": "2019-01",
+      "end": "2022-04",
+      "context": "Fictional analytics consultancy used only for documentation examples."
+    }
+  ],
+  "education": [
+    {"school": "Example State University", "degree": "B.S., Business", "year": "2018"}
+  ]
+}

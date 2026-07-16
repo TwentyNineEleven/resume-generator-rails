@@ -1,0 +1,7 @@
+{
+  "tier_1_block": ["delve", "tapestry", "game-changing", "cutting-edge", "proven track record", "results-driven"],
+  "tier_2_review": ["robust", "seamless", "transformative", "leverage", "utilize", "impactful"],
+  "passive_phrases": ["responsible for", "helped with", "worked with", "assisted with"],
+  "punctuation_block": ["—"],
+  "notes": "These are writing-quality heuristics, not proof of human or AI authorship. Customize for the candidate's real voice."
+}

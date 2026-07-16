@@ -1,0 +1,6 @@
+{
+  "reviews": [
+    {"bullet_index": "role_001:0", "status": "keep", "source_ids": ["ach_001"], "truth_risk": "low", "jd_relevance": "high", "notes": "Fictional demonstration only."},
+    {"bullet_index": "role_002:0", "status": "keep", "source_ids": ["ach_002"], "truth_risk": "low", "jd_relevance": "medium", "notes": "Fictional demonstration only."}
+  ]
+}

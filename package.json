@@ -1,0 +1,17 @@
+{
+  "name": "resume-generator-rails",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Evidence-first, privacy-safe rails for generating truthful, job-tailored resumes.",
+  "license": "MIT",
+  "scripts": {
+    "setup": "python3 -m resume_rails setup",
+    "derive-name": "python3 -m resume_rails derive-name",
+    "prompt": "python3 -m resume_rails prompt",
+    "validate": "python3 -m resume_rails validate",
+    "finalize": "python3 -m resume_rails finalize",
+    "build-docx": "python3 -m resume_rails build-docx",
+    "privacy": "python3 -m resume_rails privacy-scan",
+    "test": "python3 -m unittest discover -s tests -v"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "achievements": [
+    {
+      "id": "ach_001",
+      "role_id": "role_001",
+      "evidence": "Reduced fictional intake turnaround from 13 days to 9 days across four teams.",
+      "metrics": {"before_days": 13, "after_days": 9, "teams": 4, "reduction_percent": 31},
+      "methods": ["process mapping", "intake rules", "weekly review"],
+      "source_note": "Fictional example. Replace with a verifiable source note.",
+      "needs_verification": false
+    },
+    {
+      "id": "ach_002",
+      "role_id": "role_002",
+      "evidence": "Built a fictional Power BI reporting suite used by 18 account leads.",
+      "metrics": {"users": 18},
+      "methods": ["Power BI", "SQL", "requirements interviews"],
+      "source_note": "Fictional example. Replace with a verifiable source note.",
+      "needs_verification": false
+    }
+  ]
+}

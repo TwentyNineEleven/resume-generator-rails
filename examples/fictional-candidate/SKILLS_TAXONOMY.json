@@ -1,0 +1,8 @@
+{
+  "skills": [
+    {"name": "Program Management", "evidence_ids": ["ach_001"]},
+    {"name": "Process Improvement", "evidence_ids": ["ach_001"]},
+    {"name": "Power BI", "evidence_ids": ["ach_002"]},
+    {"name": "SQL", "evidence_ids": ["ach_002"]}
+  ]
+}

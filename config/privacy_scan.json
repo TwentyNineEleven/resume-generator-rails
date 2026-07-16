@@ -1,0 +1,10 @@
+{
+  "forbidden_literals": [
+    "REPLACE_WITH_PRIVATE_NAME",
+    "REPLACE_WITH_PRIVATE_EMAIL",
+    "REPLACE_WITH_PRIVATE_PHONE"
+  ],
+  "forbidden_regex": [],
+  "allow_paths": ["config/privacy_scan.json"],
+  "scan_extensions": [".md", ".json", ".py", ".txt", ".yml", ".yaml", ".docx"]
+}

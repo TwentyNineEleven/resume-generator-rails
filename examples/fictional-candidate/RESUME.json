@@ -1,0 +1,33 @@
+{
+  "name": "Jordan Example",
+  "title_line": "PROGRAM OPERATIONS MANAGER",
+  "contact": "Example City, ST | 555-0100 | jordan@example.invalid | linkedin.com/in/jordan-example",
+  "summary": "Program operations manager who turns service bottlenecks into clear operating routines. Brings experience across multi-site delivery, reporting, and practical process design. Reduced fictional intake turnaround 31% by redesigning rules across four teams. Pairs clear analysis with direct communication and steady cross-functional follow-through in changing environments. Targets complex program roles that need measurable execution without inflated claims.",
+  "competencies": ["Program Management", "Process Improvement", "Stakeholder Communication", "Power BI", "SQL", "Performance Reporting", "Requirements Analysis", "Operational Planning"],
+  "experience": [
+    {
+      "role_id": "role_001",
+      "company": "Northstar Services",
+      "title": "Program Operations Manager",
+      "location": "Example City, ST",
+      "dates": "05/2022 - Present",
+      "context": "Fictional multi-site services organization used only for documentation examples.",
+      "bullets": [
+        {"text": "Reduced intake turnaround 31% by redesigning rules across four service teams, cutting median processing time from 13 days to 9 days.", "source_ids": ["ach_001"]}
+      ]
+    },
+    {
+      "role_id": "role_002",
+      "company": "Harbor Analytics",
+      "title": "Business Analyst",
+      "location": "Example City, ST",
+      "dates": "01/2019 - 04/2022",
+      "context": "Fictional analytics consultancy used only for documentation examples.",
+      "bullets": [
+        {"text": "Built a Power BI reporting suite for 18 account leads by translating interviews into SQL-backed dashboards and shared metric definitions.", "source_ids": ["ach_002"]}
+      ]
+    }
+  ],
+  "additional_experience": [],
+  "education": [{"school": "Example State University", "degree": "B.S., Business", "year": "2018"}]
+}
